@@ -157,13 +157,13 @@ class PerspectiveNetwork(nn.Module):
         self.hidden_size = hidden_size
         # Feature transformer as an EmbeddingBag: row i (i < 768) is the weight column for feature i, which
         # is exactly the [768, HIDDEN] on-disk layout. mode="sum" adds the (<=32) active feature columns per
-        # position WITHOUT materialising a [batch, 32, HIDDEN] intermediate — essential at HIDDEN=1024 on an
+        # position WITHOUT materializing a [batch, 32, HIDDEN] intermediate — essential at HIDDEN=1024 on an
         # 8GB GPU. Row 768 is a forced-zero padding slot.
         self.feature_transformer = nn.EmbeddingBag(INPUT_FEATURES + 1, hidden_size, mode="sum",
                                                    padding_idx=PADDING_INDEX)
         self.feature_transformer_bias = nn.Parameter(torch.zeros(hidden_size))
         # One output head per material bucket; each position trains only its own head (gather below), so
-        # sparse phases (few pieces) get heads specialised to them instead of a compromise single head.
+        # sparse phases (few pieces) get heads specialized to them instead of a compromise single head.
         self.output = nn.Linear(2 * hidden_size, NUM_OUTPUT_BUCKETS)
         nn.init.normal_(self.feature_transformer.weight, std=0.01)
         with torch.no_grad():
