@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 #
 # The cheap rot checks for this repository: nothing here trains a net or needs a GPU, a dataset or a
@@ -110,7 +110,7 @@ jobs:
             if [ "$file" = "pipeline/new-shape-signature.sh" ]; then
               continue
             fi
-            if grep -q 'SPDX-License-Identifier: GPL-3.0-or-later' "$file"; then
+            if grep -q 'SPDX-License-Identifier: GPL-3.0-only' "$file"; then
               echo "ok      $file"
             else
               echo "MISSING $file"

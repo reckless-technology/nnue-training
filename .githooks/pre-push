@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 # Refuse a push of any commit not authored and committed as Jonny Reckless <jonny@recklesstechnology.com>.
 #

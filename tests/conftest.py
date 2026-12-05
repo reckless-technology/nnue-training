@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 """Shared fixtures: puts `spec/` and `pytorch/` on `sys.path`, and builds `bulletformat` records.
 

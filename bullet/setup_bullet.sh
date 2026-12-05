@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 # Set up the bullet NNUE trainer for Pawnstar with minimal fuss: clone bullet at the pinned commit,
 # install our trainer + reference-evaluator examples, and register them in bullet's Cargo.toml.

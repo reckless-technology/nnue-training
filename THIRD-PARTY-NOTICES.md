@@ -1,7 +1,7 @@
 # Third-party notices
 
-This repository is licensed **GPL-3.0-or-later** (see [LICENSE](LICENSE)). It contains portions of one
-third-party work, which is licensed under the MIT license. GPL-3.0-or-later can incorporate MIT-licensed code
+This repository is licensed **GPL-3.0-only** (see [LICENSE](LICENSE)). It contains portions of one
+third-party work, which is licensed under the MIT license. GPL-3.0-only can incorporate MIT-licensed code
 provided the MIT copyright and permission notice is kept, and this file is where it is kept. It is also named in
 the header of each file concerned.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 # Measure what fraction of an assembled NNUE training pool is distinct positions - the cheap check that a
 # data campaign is not generating the same games over and over - and audit the campaign identities the

@@ -340,9 +340,10 @@ not hand `bash` a `\r` on every line.
 
 ## License
 
-**The code in this repository is GPL-3.0-or-later.** [LICENSE](LICENSE) is the GPLv3 text exactly as
-`pawnstar`, `pawnstar-rs`, `pawnstar-go`, `trebuchet` and the shared toolkit carry it. Each source file
-carries an `SPDX-License-Identifier: GPL-3.0-or-later` line and a `Copyright (C) 2026 Jonny Reckless`
+**The code in this repository is licensed under the GNU General Public License, version 3 only
+(GPL-3.0-only), not "or later".** [LICENSE](LICENSE) is the GPLv3 text exactly as `pawnstar`, `pawnstar-rs`,
+`pawnstar-go`, `trebuchet` and the shared toolkit carry it. Each source file
+carries an `SPDX-License-Identifier: GPL-3.0-only` line and a `Copyright (C) 2026 Jonny Reckless`
 line; Markdown, `requirements.txt` and the `.gitkeep` placeholders carry none, and
 `pipeline/new-shape-signature.sh` deliberately carries none either, because its value is being
 byte-identical to the three engine copies.
@@ -361,7 +362,7 @@ Three things are licensed separately, and are not the same thing:
 <https://github.com/jw1912/bullet>). It is a dependency, not vendored: `bullet/setup_bullet.sh` clones
 it at a pinned commit. But `bullet/pawnstar.rs` was written starting from bullet's own
 `examples/simple.rs`, and `bullet/pawnstar_eval.rs` follows that example's inference, so portions of
-those two files are bullet's. They carry `GPL-3.0-or-later AND MIT` and bullet's copyright line, and
+those two files are bullet's. They carry `GPL-3.0-only AND MIT` and bullet's copyright line, and
 the MIT notice is kept in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Nothing else here derives
 from bullet; reading its on-disk record format in `pytorch/bulletformat.py` is format compatibility
 only.
