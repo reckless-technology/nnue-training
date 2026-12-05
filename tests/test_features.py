@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 """The featurizer and the integer forward pass, against values worked out independently here."""
 import numpy as np

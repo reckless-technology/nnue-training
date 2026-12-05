@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Jonny Reckless
 """The RNNUE1 container module: the CRC, the map, the header layout and the reader's refusals."""
 import struct

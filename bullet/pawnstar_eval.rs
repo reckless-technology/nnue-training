@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later AND MIT
+// SPDX-License-Identifier: GPL-3.0-only AND MIT
 // Copyright (C) 2026 Jonny Reckless
 // Copyright (c) 2023 Jamie Whiting
 //
